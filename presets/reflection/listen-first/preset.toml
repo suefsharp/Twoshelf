@@ -1,0 +1,4 @@
+id = "listen-first"
+version = 1
+mode = "reflection"
+description = "Listen first, analyse little, check understanding before anything else."

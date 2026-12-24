@@ -1,0 +1,4 @@
+id = "blank"
+version = 1
+mode = "reflection"
+description = "Empty. You write the reflection style yourself."

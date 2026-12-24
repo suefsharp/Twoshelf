@@ -1,0 +1,1 @@
+The island is small: a lighthouse, a stone cottage, a vegetable patch, a jetty and a path along the cliff. Supply boats come rarely. The lamp is lit at dusk and a logbook is kept every night. The seasons here are measured by the wind.
