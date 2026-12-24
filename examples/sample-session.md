@@ -1,6 +1,6 @@
 # Who knows the dog's name?
 
-These are CLI excerpts from one offline `python3 -m examples.demo` run. All events are fictional. The demo supplies the replies. Setup, captions, request dumps and some commands are omitted; the [README](../README.md#try-it-without-a-model) shows the full output. Among the omitted commands are the `/summarize` before `/revoke` that stores a reflection summary, `m_7b9ec38d35004ac99bc178850bbe777e`, the `/why` after `/revoke` that still prints that stale summary from the local database, and the restart that rewrites it. Use your own IDs when trying the commands.
+These are CLI excerpts from one offline `python3 -m examples.demo` run. All events are fictional. The demo supplies the replies. Setup, captions, request dumps and some commands are omitted; the [README](../README.md#try-the-offline-demo-without-a-model) shows the full output. Among the omitted commands are the `/summarize` before `/revoke` that stores a reflection summary, `m_7b9ec38d35004ac99bc178850bbe777e`, the `/why` after `/revoke` that still prints that stale summary from the local database, and the restart that rewrites it. Use your own IDs when trying the commands.
 
 ## Companion
 
