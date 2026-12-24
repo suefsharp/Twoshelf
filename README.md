@@ -1,10 +1,12 @@
-# Twoshelf
+# Twoshelf: an AI companion and reflection chat with two separate memories
 
-Use **companion** to tell a fictional story and **reflection** to think through real events. The two sides keep separate memories by default. In chat you can approve one exact item at a time, trace its origin and withdraw permission for future use.
+Twoshelf is an open-source AI companion chat app for the command line. It is written in Python and by default talks to a local LLM through Ollama. Use **companion** to tell a fictional story and **reflection** to think through real events. The two sides keep separate memories by default. In chat you can approve one exact item at a time, trace its origin and withdraw permission for future use.
+
+If you build AI companions or LLM memory, the [design notes](docs/design-notes.md) explain how consent, provenance and withdrawal work here.
 
 **Adults only (18+).** This open-source reference implementation is code only. There is no hosted service. Twoshelf is not therapy, medical advice, a crisis service or a substitute for professional help.
 
-## 10-minute quick start
+## 10-minute quick start with a local LLM (Ollama)
 
 Use a POSIX system with Python 3.11+ whose `sqlite3` module works (`python3 -c "import sqlite3"`), and Ollama installed. Development testing used Python 3.15 on macOS; 3.11 itself has not been run. Model download time depends on your connection.
 
@@ -44,7 +46,7 @@ What is the keeper's boat called?
 
 Check the stored wording against the reply. Ending the session first lets you test recall without the previous chat pair. A model can still guess wrong.
 
-## Try it without a model
+## Try the offline demo without a model
 
 ```sh
 python3 -m examples.demo
@@ -178,7 +180,7 @@ Choose either mode or both at setup. Companion offers `keeper` (an island lighth
 
 Edit your copy in `settings/<mode>/`: `character.md` and `background.md` for companion, `style.md` for reflection. Two limits apply. A single file over 20,000 characters prevents chat from starting. One whole request holds 12,000 characters, 1,024 of them kept for the reply, and your role text, the known facts and the message you type all share the rest. If a mode has no room left for a message, chat says so when it starts. The `source.toml` in your copy records the preset ID, version and content hash. Startup announces a newer shipped version and leaves your edits alone. Compare before replacing.
 
-## Memory commands
+## Memory commands: consent, provenance and withdrawal
 
 Run these from the shell using the launcher variable above (set it again in a new terminal). For development from the checkout, use a separate test home:
 
