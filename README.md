@@ -1,10 +1,31 @@
-# Twoshelf: an AI companion and reflection chat with two separate memories
+# Twoshelf: an AI companion for stories, and a place to step back from them
 
-Twoshelf is an open-source AI companion chat app for the command line. It is written in Python and by default talks to a local LLM through Ollama. Use **companion** to tell a fictional story and **reflection** to think through real events. The two sides keep separate memories by default. In chat you can approve one exact item at a time, trace its origin and withdraw permission for future use.
+Spend an evening in a story with an AI companion. Then step out of it and think about what stayed with you.
+
+Twoshelf has two sides. **Companion** is for fiction: you and the AI make up a world together, starting with a dry-humoured lighthouse keeper if you like. **Reflection** is for real life: its starting style is to listen first and ask one question at a time.
+
+**Why two?** Because it is hard to look at a story while you are inside it. From the reflection side you can bring in a summary of the story and look at it from outside. It arrives marked as fiction, so that a promise made at the lighthouse is not mistaken for one you made in real life.
+
+**You decide what crosses over.** Reflection does not see your stories unless you share one. You see the exact text before you say yes, and you can withdraw it from future use. Withdrawing does not erase the original from your disk.
+
+**It runs on your own computer.** With the default setup it uses a free local model through Ollama, so your chats are not sent to an online AI service.
+
+Here is the idea, as a made-up illustration (shortened, not a recorded chat):
+
+```text
+companion>  The ferry isn't coming. I promise to keep the lamp lit with you until dawn.
+Keeper:     Then you'll want the good chair. The other one has opinions.
+
+            You save a summary, switch to reflection and share it.
+
+Share this exact text? [y/N] yes
+reflection> Why has that promise stayed with me?
+Reflection: In the story, you promised to stay until dawn. What about it stays with you?
+```
+
+**Adults only (18+).** This open-source reference implementation is code only. There is no hosted service, and for now you use it by typing in a terminal. Twoshelf is not therapy, medical advice, a crisis service or a substitute for professional help. A local model can still get things wrong; see [known limits](#what-works-today-and-known-limits).
 
 If you build AI companions or LLM memory, the [design notes](docs/design-notes.md) explain how consent, provenance and withdrawal work here.
-
-**Adults only (18+).** This open-source reference implementation is code only. There is no hosted service. Twoshelf is not therapy, medical advice, a crisis service or a substitute for professional help.
 
 ## 10-minute quick start with a local LLM (Ollama)
 
