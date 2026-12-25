@@ -4,26 +4,31 @@ Spend an evening in a story with an AI companion. Then step out of it and think 
 
 Twoshelf has two sides. **Companion** is for fiction: you and the AI make up a world together, starting with a dry-humoured lighthouse keeper if you like. **Reflection** is for real life: its starting style is to listen first and ask one question at a time.
 
-**Why two?** Because it is hard to look at a story while you are inside it. From the reflection side you can bring in a summary of the story and look at it from outside. It arrives marked as fiction, so that a promise made at the lighthouse is not mistaken for one you made in real life.
+**Why two?** Because it is hard to look at a story while you are inside it. From the reflection side you can bring in a short summary of what you said in the story and look at it from outside. The built-in summary uses your own lines, not the AI's. It arrives labelled as fiction, to tell the model that a promise made at the lighthouse was part of a story. A model can still misread the label.
 
-**You decide what crosses over.** Reflection does not see your stories unless you share one. You see the exact text before you say yes, and you can withdraw it from future use. Withdrawing does not erase the original from your disk.
+**You decide what crosses over.** Reflection does not see your stories unless you share a saved summary. You see the exact text before you say yes, and you can withdraw that permission later. Withdrawing does not erase what is already on your disk; see [what withdrawal does](#what-works-today-and-known-limits).
 
 **It runs on your own computer.** With the default setup it uses a free local model through Ollama, so your chats are not sent to an online AI service.
 
 Here is the idea, as a made-up illustration (shortened, not a recorded chat):
 
 ```text
-companion>  The ferry isn't coming. I promise to keep the lamp lit with you until dawn.
-Keeper:     Then you'll want the good chair. The other one has opinions.
+In the story
+  You:         The ferry isn't coming. I promise to keep the lamp lit with you until dawn.
+  Keeper:      Then you'll want the good chair. The other one has opinions.
 
-            You save a summary, switch to reflection and share it.
+You save a summary, switch to reflection and choose to share it
+  Twoshelf:    Share with reflection?
+               You promised to keep the lamp lit with the keeper until dawn.
+               Share this exact text? [y/N]
+  You:         yes
 
-Share this exact text? [y/N] yes
-reflection> Why has that promise stayed with me?
-Reflection: In the story, you promised to stay until dawn. What about it stays with you?
+In reflection
+  You:         Why has that promise stayed with me?
+  Reflection:  In the story, you promised to stay until dawn. What about it stays with you?
 ```
 
-**Adults only (18+).** This open-source reference implementation is code only. There is no hosted service, and for now you use it by typing in a terminal. Twoshelf is not therapy, medical advice, a crisis service or a substitute for professional help. A local model can still get things wrong; see [known limits](#what-works-today-and-known-limits).
+**Adults only (18+).** Twoshelf is free, open-source software that you install yourself. There is no hosted service, and you use it by typing in a terminal. Twoshelf is not therapy, medical advice, a crisis service or a substitute for professional help. A local model can still get things wrong; see [known limits](#what-works-today-and-known-limits).
 
 If you build AI companions or LLM memory, the [design notes](docs/design-notes.md) explain how consent, provenance and withdrawal work here.
 
